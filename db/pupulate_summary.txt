@@ -1,0 +1,21 @@
+# ZavarovalnicaHorica - Seeded Claims & Document Links Reference
+# CLAIM_ID | STATUS      | TYPE   | AMOUNT   | POLICY_NUMBER   | CUSTOMER_EMAIL     | CUSTOMER_UUID                        | DOCUMENT_UUID (documents.id)         | FILE_NAME
+CLM-1001   | Approved    | CAR    |  250.00  | POL-CAR-1001    | client1@test.com   | 40000000-0000-0000-0000-000000000001 | d0000000-0000-0000-0000-000000000001 | mirror-invoice-clm-1001.txt
+CLM-1002   | NeedsReview | CAR    | 1450.00  | POL-CAR-1002    | client2@test.com   | 40000000-0000-0000-0000-000000000002 | d0000000-0000-0000-0000-000000000002 | bumper-quote-clm-1002.txt
+CLM-1002   | NeedsReview | CAR    | 1450.00  | POL-CAR-1002    | client2@test.com   | 40000000-0000-0000-0000-000000000002 | d0000000-0000-0000-0000-000000000003 | accident-statement-clm-1002.txt
+CLM-1003   | NeedsReview | HOME   | 3200.00  | POL-HOME-1003   | client3@test.com   | 40000000-0000-0000-0000-000000000003 | d0000000-0000-0000-0000-000000000004 | plumber-report-clm-1003.txt
+CLM-1004   | NeedsInfo   | TRAVEL |  480.00  | POL-TRAVEL-1004 | client4@test.com   | 40000000-0000-0000-0000-000000000004 | d0000000-0000-0000-0000-000000000005 | clothing-receipts-clm-1004.txt
+CLM-1005   | Submitted   | HEALTH |  190.00  | POL-HEALTH-1005 | client5@test.com   | 40000000-0000-0000-0000-000000000005 | d0000000-0000-0000-0000-000000000006 | dental-invoice-clm-1005.txt
+CLM-1006   | Submitted   | CAR    |  890.00  | POL-CAR-1006    | client6@test.com   | 40000000-0000-0000-0000-000000000006 | d0000000-0000-0000-0000-000000000007 | windshield-estimate-clm-1006.txt
+CLM-1006   | Submitted   | CAR    |  890.00  | POL-CAR-1006    | client6@test.com   | 40000000-0000-0000-0000-000000000006 | d0000000-0000-0000-0000-000000000008 | highway-photo-note-clm-1006.txt
+CLM-1007   | Approved    | HOME   | 2100.00  | POL-HOME-1007   | client7@test.com   | 40000000-0000-0000-0000-000000000007 | d0000000-0000-0000-0000-000000000009 | roof-repair-invoice-clm-1007.txt
+CLM-1008   | Rejected    | TRAVEL | 1800.00  | POL-TRAVEL-1008 | client8@test.com   | 40000000-0000-0000-0000-000000000008 | d0000000-0000-0000-0000-000000000010 | hotel-receipt-clm-1008.txt
+CLM-1009   | NeedsReview | HEALTH |  640.00  | POL-HEALTH-1009 | client9@test.com   | 40000000-0000-0000-0000-000000000009 | d0000000-0000-0000-0000-000000000011 | physio-referral-clm-1009.txt
+CLM-1010   | NeedsInfo   | CAR    | 5400.00  | POL-CAR-1010    | client10@test.com  | 40000000-0000-0000-0000-000000000010 | d0000000-0000-0000-0000-000000000012 | tow-receipt-clm-1010.txt
+
+# Review IDs referenced:
+# CLM-1004 -> REV-1004 (NeedsInfo, reviewer1@test.com)
+# CLM-1007 -> REV-1007 (Approved,  reviewer1@test.com)
+# CLM-1008 -> REV-1008 (Rejected,  reviewer2@test.com)
+# CLM-1010 -> REV-1010 (NeedsInfo, reviewer2@test.com)
+# Claims awaiting review in review_staging: CLM-1002, CLM-1003, CLM-1009
