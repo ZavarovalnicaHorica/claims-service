@@ -6,6 +6,7 @@ using Horica.ClaimsService.Infrastructure.Messaging;
 using Horica.ClaimsService.Infrastructure.Persistence;
 using Horica.ClaimsService.Infrastructure.Policies;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+using Prometheus;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -66,6 +67,8 @@ app.MapHealthChecks("/health/ready", new HealthCheckOptions
 {
     Predicate = registration => registration.Tags.Contains("ready")
 });
+app.UseHttpMetrics();
+app.MapMetrics();
 
 app.Run();
 
